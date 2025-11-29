@@ -1,0 +1,6 @@
+requests
+pandas
+matplotlib
+psycopg[binary]
+clickhouse-connect
+clickhouse-driver
